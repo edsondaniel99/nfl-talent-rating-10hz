@@ -1,6 +1,3 @@
-# nfl-talent-rating-10hz
-Evaluación de prospectos de perímetro de la NFL (WR/CB/SS/FS) con cinemática a 10 Hz, pipeline zero-leakage (Polars + scikit-learn) y auditoría de equidad posicional con Bootstrap pareado.
-
 #  NFL Perimeter Talent Rating (0–100): Biomecánica a 10 Hz y Equidad Posicional
 
 > **Auditoría biomecánica y modelado supervisado *zero-leakage* para corregir el sesgo ofensivo en la evaluación de prospectos de perímetro (WR, CB, SS, FS).**
