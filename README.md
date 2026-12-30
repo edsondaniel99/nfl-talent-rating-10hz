@@ -40,14 +40,19 @@ Al auditar el **Top 25%** mediante Bootstrap estratificado pareado, el **NFL Tal
 
 ---
 
-##  Cómo Reproducir este Proyecto
-1. Clona el repositorio:
+## 📂 Entregables y Datos Procesados
+* **Notebook Principal:** [notebooks/NFL_Talent_Rating_0_100.ipynb](notebooks/NFL_Talent_Rating_0_100.ipynb)
+* **Matriz Final de Scouting ($N = 175$):** [data/processed/NFL_Talent_Rating_0_100_Final.csv](data/processed/NFL_Talent_Rating_0_100_Final.csv)
+* **Visualizaciones (300 DPI):** Disponibles en la carpeta [reports/figures/](reports/figures/)
+
+## 🚀 Cómo Reproducir este Proyecto
+1. Clona este repositorio:
    ```bash
-   git clone https://github.com
-   cd nfl-perimeter-talent-rating
+   git clone https://github.com/edsondaniel99/nfl-talent-rating-10hz.git
+   cd nfl-talent-rating-10hz
    ```
 2. Instala las dependencias:
    ```bash
    pip install -r requirements.txt
    ```
-3. Coloca los archivos CSV originales (`players.csv`, `games.csv`, `combine_tracking.csv`, `combine_results.csv`, `player_play.csv`) dentro de la carpeta `data/` y ejecuta `notebooks/NFL_Talent_Rating_0_100.ipynb`.
+3. Coloca los CSV originales (`players.csv`, `games.csv`, `combine_tracking.csv`, `combine_results.csv`, `player_play.csv`) en `data/` y ejecuta `notebooks/NFL_Talent_Rating_0_100.ipynb`.
