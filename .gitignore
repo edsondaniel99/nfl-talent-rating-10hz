@@ -1,0 +1,9 @@
+# Datos crudos pesados
+data/*.csv
+!data/processed/NFL_Talent_Rating_0_100_Final.csv
+
+# Entornos y cachés de Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+env/
